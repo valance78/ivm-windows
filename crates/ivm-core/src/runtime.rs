@@ -170,7 +170,12 @@ pub trait RuntimeBackend: Send + Sync {
         unsupported(Capability::StartDevice)
     }
 
-    fn install_application(&self, _runtime_ref: &str, _package_path: &Path) -> IvmResult<()> {
+    fn install_application(
+        &self,
+        _runtime_ref: &str,
+        _package_path: &Path,
+        _bundle_id: &str,
+    ) -> IvmResult<()> {
         unsupported(Capability::InstallApplication)
     }
 

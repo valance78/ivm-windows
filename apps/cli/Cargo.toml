@@ -1,0 +1,22 @@
+[package]
+name = "ivm-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ivm-cli"
+path = "src/main.rs"
+
+[dependencies]
+ivm-core = { path = "../../crates/ivm-core" }
+ivm-device-manager = { path = "../../crates/ivm-device-manager" }
+ivm-packages = { path = "../../crates/ivm-packages" }
+ivm-platform-windows = { path = "../../crates/ivm-platform-windows" }
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

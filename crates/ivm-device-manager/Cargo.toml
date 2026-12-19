@@ -1,0 +1,22 @@
+[package]
+name = "ivm-device-manager"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ivm-core = { path = "../ivm-core" }
+ivm-storage = { path = "../ivm-storage" }
+ivm-packages = { path = "../ivm-packages" }
+ivm-runtime = { path = "../ivm-runtime" }
+ivm-platform-windows = { path = "../ivm-platform-windows" }
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+tracing.workspace = true
+walkdir.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
