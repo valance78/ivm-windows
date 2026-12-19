@@ -63,7 +63,7 @@ fn delete_device(state: State<AppState>, id: String, purge: bool) -> Result<(), 
 #[tauri::command]
 fn export_device_config(state: State<AppState>, id: String, output: String) -> Result<String, IvmError> {
     let manager = state.manager.lock().unwrap();
-    Ok(manager.export_device_config(&id, std::path::Path::new(&output))?.display().to_string())
+    Ok(manager.export_device_config(&id, std::path::Path::new(&output))?)
 }
 
 #[tauri::command]
@@ -75,7 +75,7 @@ fn import_device_config(state: State<AppState>, input: String) -> Result<serde_j
 #[tauri::command]
 fn open_device_folder(state: State<AppState>, id: String) -> Result<String, IvmError> {
     let manager = state.manager.lock().unwrap();
-    Ok(manager.open_device_folder(&id)?.display().to_string())
+    Ok(manager.open_device_folder(&id)?)
 }
 
 #[tauri::command]
@@ -175,9 +175,8 @@ fn os_catalog(state: State<AppState>) -> Result<serde_json::Value, IvmError> {
 }
 
 #[tauri::command]
-fn version(state: State<AppState>) -> Result<serde_json::Value, IvmError> {
-    let manager = state.manager.lock().unwrap();
-    Ok(serde_json::to_value(manager.version())?)
+fn version() -> Result<serde_json::Value, IvmError> {
+    Ok(serde_json::json!({"name": "iVM", "version": ivm_core::APP_VERSION}))
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
