@@ -25,6 +25,7 @@ export const api = {
   restoreSnapshot: (id: string) => invoke<any>('restore_snapshot', { id }),
   deleteSnapshot: (id: string) => invoke<any>('delete_snapshot', { id }),
   doctor: () => invoke<any>('run_diagnostics'),
+  profiles: () => invoke<any>('profiles'),
   osCatalog: () => invoke<any>('os_catalog'),
   version: () => invoke<any>('version'),
 }

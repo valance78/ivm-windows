@@ -7,6 +7,13 @@ members = [
     "crates/ivm-platform-windows",
     "crates/ivm-runtime",
     "crates/ivm-device-manager",
+    "crates/ivm-graphics",
+    "crates/ivm-input",
+    "crates/ivm-audio",
+    "crates/ivm-network",
+    "crates/ivm-snapshots",
+    "crates/ivm-settings",
+    "crates/ivm-logging",
     "apps/cli",
     "apps/desktop/src-tauri",
 ]

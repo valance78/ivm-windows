@@ -1748,6 +1748,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "ivm-audio"
+version = "1.0.0"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "ivm-cli"
 version = "1.0.0"
 dependencies = [
@@ -1809,6 +1816,35 @@ dependencies = [
 ]
 
 [[package]]
+name = "ivm-graphics"
+version = "1.0.0"
+dependencies = [
+ "serde",
+]
+
+[[package]]
+name = "ivm-input"
+version = "1.0.0"
+dependencies = [
+ "serde",
+]
+
+[[package]]
+name = "ivm-logging"
+version = "1.0.0"
+dependencies = [
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "ivm-network"
+version = "1.0.0"
+dependencies = [
+ "serde",
+]
+
+[[package]]
 name = "ivm-packages"
 version = "1.0.0"
 dependencies = [
@@ -1847,6 +1883,23 @@ dependencies = [
  "serde",
  "serde_json",
  "tempfile",
+]
+
+[[package]]
+name = "ivm-settings"
+version = "1.0.0"
+dependencies = [
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "ivm-snapshots"
+version = "1.0.0"
+dependencies = [
+ "chrono",
+ "serde",
+ "uuid",
 ]
 
 [[package]]

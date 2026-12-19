@@ -1,0 +1,19 @@
+name: windows-build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: cargo build --release -p ivm-cli
+      - run: cd apps/desktop && npm install && npm run build
+      - run: cargo build --release -p ivm-desktop
+      - run: makensis installer/iVM.nsi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ivm-windows
+          path: dist/

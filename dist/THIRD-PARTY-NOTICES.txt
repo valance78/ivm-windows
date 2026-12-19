@@ -1,0 +1,3 @@
+iVM own components are MIT licensed.
+touchHLE is MPL-2.0 source / GPL-3.0-or-later binaries and is not bundled.
+Xcode and Apple SDKs are subject to Apple terms.

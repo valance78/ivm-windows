@@ -169,6 +169,12 @@ fn run_diagnostics(state: State<AppState>) -> Result<serde_json::Value, IvmError
 }
 
 #[tauri::command]
+fn profiles(state: State<AppState>) -> Result<serde_json::Value, IvmError> {
+    let manager = state.manager.lock().unwrap();
+    Ok(serde_json::to_value(manager.profiles())?)
+}
+
+#[tauri::command]
 fn os_catalog(state: State<AppState>) -> Result<serde_json::Value, IvmError> {
     let manager = state.manager.lock().unwrap();
     Ok(serde_json::to_value(manager.os_catalog())?)
@@ -188,8 +194,8 @@ pub fn run() {
             list_devices, create_device, start_device, stop_device, restart_device, delete_device,
             export_device_config, import_device_config, open_device_folder, inspect_package,
             install_package, list_apps, launch_app, uninstall_app, screenshot, runtime_views,
-            connect_remote, disconnect_remote, connection_status, list_snapshots, create_data_snapshot,
-            restore_snapshot, delete_snapshot, run_diagnostics, os_catalog, version
+            connect_remote, disconnect_remote, connection_status,             list_snapshots, create_data_snapshot,
+            restore_snapshot, delete_snapshot, run_diagnostics, profiles, os_catalog, version
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

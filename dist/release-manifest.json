@@ -1,0 +1,27 @@
+{
+  "name": "iVM",
+  "version": "1.0.0",
+  "platform": "Windows x64",
+  "artifacts": [
+    {
+      "name": "iVM.exe",
+      "size": 14209536,
+      "sha256": "b9dc6298b16dfc388422547fea3362e4021938f3c791486cf51963fe43b68555"
+    },
+    {
+      "name": "ivm-cli.exe",
+      "size": 7298048,
+      "sha256": "304716923d77810287cb810c68639e1a951260b94208f5b62f88a0ad619a253c"
+    },
+    {
+      "name": "iVM-Setup-1.0.0-x64.exe",
+      "size": 6501856,
+      "sha256": "f657dcf867ebb8cd793b62fa12016fade82fdc68e2aec7a68eb81ee891002048"
+    },
+    {
+      "name": "iVM-Portable-1.0.0-x64.zip",
+      "size": 8547407,
+      "sha256": "68e1feed84a3130ff7d75e7d5f0ad95192fb466681bf4c1366c5ae9502cc47e8"
+    }
+  ]
+}
