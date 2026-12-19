@@ -5,8 +5,6 @@ apps/desktop/src-tauri/gen/
 apps/macos-companion/.build/
 apps/macos-companion/build/
 dist/*.zip
-dist/*.exe
-dist/*.msi
 !dist/README.txt
 !dist/THIRD-PARTY-NOTICES.txt
 !dist/BUILD-REPORT.md
