@@ -1,0 +1,17 @@
+/target/
+**/node_modules/
+apps/desktop/dist/
+apps/desktop/src-tauri/gen/
+apps/macos-companion/.build/
+apps/macos-companion/build/
+dist/*.zip
+dist/*.exe
+dist/*.msi
+!dist/README.txt
+!dist/THIRD-PARTY-NOTICES.txt
+!dist/BUILD-REPORT.md
+*.log
+.DS_Store
+Thumbs.db
+.ivm-test-data/
+xwin-cache/
