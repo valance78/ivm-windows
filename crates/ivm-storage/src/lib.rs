@@ -390,6 +390,16 @@ ON CONFLICT(device_id, bundle_id) DO UPDATE SET
         Ok(count > 0)
     }
 
+    pub fn clear_installed_apps(&self, device_id: &str) -> IvmResult<()> {
+        let conn = self.connect()?;
+        conn.execute(
+            "DELETE FROM installed_apps WHERE device_id = ?1",
+            params![device_id],
+        )
+        .map_err(storage_err)?;
+        Ok(())
+    }
+
     // ----- snapshots --------------------------------------------------------
 
     pub fn save_snapshot(&self, snapshot: &SnapshotRecord) -> IvmResult<()> {
